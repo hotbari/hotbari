@@ -7,6 +7,10 @@
 
   <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 📫 Contact 📫 </h2> <br> 
   
+  <a href="https://www.linkedin.com/in/yeonsu-kim-ab361b379/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"/>
+  </a>
+
   <a href="https://velog.io/@hotbari">
     <img src="https://img.shields.io/badge/Velog-1EBC8F?style=for-the-badge&logo=velog&logoColor=white"/>
   </a>
