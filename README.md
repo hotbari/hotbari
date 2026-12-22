@@ -7,10 +7,6 @@
 
   <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 📫 Contact 📫 </h2> <br> 
   
-  <a href="https://coffee-sale-1d3.notion.site/99e4ec15001e822da59c01a38500490c">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white"/>
-  </a>
-
   <a href="https://velog.io/@hotbari">
     <img src="https://img.shields.io/badge/Velog-1EBC8F?style=for-the-badge&logo=velog&logoColor=white"/>
   </a>
